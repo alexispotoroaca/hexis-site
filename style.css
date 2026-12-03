@@ -8,7 +8,9 @@
   --line: #1f1f23;
   --text: #f2f2f4;
   --dim: #9a9aa2;
-  --blue: #2f6bff;
+  --accent: #7c4dff;
+  --link: #b69cff; /* violet text on black (#7c4dff alone is under 4.5:1 for small text) */
+  --accent-bg: #1a1433;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -19,11 +21,12 @@ body {
   font: 400 16px/1.6 Manrope, -apple-system, system-ui, sans-serif;
 }
 main { max-width: 720px; margin: 0 auto; padding: 28px 20px 64px; }
-a { color: var(--blue); text-decoration: none; }
+a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
 header.top { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
 header.top img { width: 40px; height: 40px; border-radius: 10px; }
+::selection { background: var(--accent); color: #fff; }
 header.top .brand { font-weight: 800; font-size: 20px; color: var(--text); letter-spacing: -0.01em; }
 header.top nav { margin-left: auto; display: flex; gap: 16px; font-weight: 600; font-size: 14px; }
 header.top nav a { color: var(--dim); }
